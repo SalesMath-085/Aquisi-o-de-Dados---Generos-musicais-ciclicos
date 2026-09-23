@@ -1,0 +1,1139 @@
+recording_mbid,genre,macro_genre,genre_source,genre_weight
+04d072e6-d88c-4763-926b-22e2f8011415,blues,Jazz/Blues,genre,0.16666666666666666
+04d072e6-d88c-4763-926b-22e2f8011415,doo-wop,Vocal/Tradicional,genre,0.16666666666666666
+04d072e6-d88c-4763-926b-22e2f8011415,pop rock,Rock,genre,0.16666666666666666
+04d072e6-d88c-4763-926b-22e2f8011415,r&b,R&B/Soul,genre,0.16666666666666666
+04d072e6-d88c-4763-926b-22e2f8011415,rock and roll,Rock,genre,0.16666666666666666
+04d072e6-d88c-4763-926b-22e2f8011415,soul,R&B/Soul,genre,0.16666666666666666
+0548cccd-9af0-458a-9b2f-5b47a6b3cf1e,country,Country/Folk,genre,1.0
+06327335-a6f0-4a53-ab49-d57610b20481,contemporary r&b,R&B/Soul,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,dance,Eletronica/Dance,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,deep house,Eletronica/Dance,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,disco,Eletronica/Dance,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,future bass,Outros/Nao classificado,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,gospel,Gospel/Religiosa,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,house,Eletronica/Dance,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,neo soul,R&B/Soul,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,new jack swing,Jazz/Blues,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,pop,Pop,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,pop soul,R&B/Soul,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,r&b,R&B/Soul,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,soul,R&B/Soul,artist_genre_fallback,0.05555555555555555
+06327335-a6f0-4a53-ab49-d57610b20481,trap,Hip-Hop/Rap,artist_genre_fallback,0.05555555555555555
+06594490-6191-485c-afff-3f268c5956e7,dance,Eletronica/Dance,genre,0.5
+06594490-6191-485c-afff-3f268c5956e7,pop,Pop,genre,0.5
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,ballad,Outros/Nao classificado,genre,0.16666666666666666
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,classic rock,Rock,genre,0.16666666666666666
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,pop,Pop,genre,0.16666666666666666
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,pop rock,Rock,genre,0.16666666666666666
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,rock,Rock,genre,0.16666666666666666
+06cdb02d-da8e-46ee-b6cd-86605a2bc618,singer-songwriter,Outros/Nao classificado,genre,0.16666666666666666
+0c52b481-d5c3-4088-8356-9735136d9c34,classic country,Country/Folk,genre,0.2
+0c52b481-d5c3-4088-8356-9735136d9c34,country,Country/Folk,genre,0.2
+0c52b481-d5c3-4088-8356-9735136d9c34,honky tonk,Outros/Nao classificado,genre,0.2
+0c52b481-d5c3-4088-8356-9735136d9c34,traditional country,Country/Folk,genre,0.2
+0c52b481-d5c3-4088-8356-9735136d9c34,western,Outros/Nao classificado,genre,0.2
+0cc14646-cc64-4bd5-8a4c-c395632b0d46,country,Country/Folk,artist_genre_fallback,0.2
+0cc14646-cc64-4bd5-8a4c-c395632b0d46,honky tonk,Outros/Nao classificado,artist_genre_fallback,0.2
+0cc14646-cc64-4bd5-8a4c-c395632b0d46,rockabilly,Rock,artist_genre_fallback,0.2
+0cc14646-cc64-4bd5-8a4c-c395632b0d46,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.2
+0cc14646-cc64-4bd5-8a4c-c395632b0d46,traditional country,Country/Folk,artist_genre_fallback,0.2
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,baroque pop,Pop,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,beat music,Outros/Nao classificado,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,classic rock,Rock,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,folk pop,Pop,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,folk rock,Rock,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,pop,Pop,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,pop rock,Rock,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,psychedelic,Outros/Nao classificado,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,psychedelic folk,Country/Folk,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,psychedelic pop,Pop,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,rock,Rock,genre,0.08333333333333333
+0d03f94c-ea55-4b77-b4b4-7b42d993d473,sunshine pop,Pop,genre,0.08333333333333333
+0de94f43-921a-40a5-8358-676372f1eb92,big band,Outros/Nao classificado,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,dance,Eletronica/Dance,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,disco,Eletronica/Dance,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,funk,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,jazz,Jazz/Blues,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,progressive soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,psychedelic soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,r&b,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,smooth soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0de94f43-921a-40a5-8358-676372f1eb92,soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+0e6ca8f5-047a-4f1c-9c82-ba789708ccfb,country,Country/Folk,artist_genre_fallback,0.2
+0e6ca8f5-047a-4f1c-9c82-ba789708ccfb,country pop,Pop,artist_genre_fallback,0.2
+0e6ca8f5-047a-4f1c-9c82-ba789708ccfb,rockabilly,Rock,artist_genre_fallback,0.2
+0e6ca8f5-047a-4f1c-9c82-ba789708ccfb,soul,R&B/Soul,artist_genre_fallback,0.2
+0e6ca8f5-047a-4f1c-9c82-ba789708ccfb,traditional country,Country/Folk,artist_genre_fallback,0.2
+0ff4ac8a-a824-45ca-a26b-486a5633fbec,dance-pop,Pop,artist_genre_fallback,0.2
+0ff4ac8a-a824-45ca-a26b-486a5633fbec,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.2
+0ff4ac8a-a824-45ca-a26b-486a5633fbec,pop,Pop,artist_genre_fallback,0.2
+0ff4ac8a-a824-45ca-a26b-486a5633fbec,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.2
+0ff4ac8a-a824-45ca-a26b-486a5633fbec,west coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.2
+118e7188-960f-42c7-8e09-a4f54e067116,east coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,gangsta rap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,hardcore hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,southern hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+118e7188-960f-42c7-8e09-a4f54e067116,trap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+11bee522-d151-441c-8905-96f4078ae837,classic country,Country/Folk,genre,0.16666666666666666
+11bee522-d151-441c-8905-96f4078ae837,country,Country/Folk,genre,0.16666666666666666
+11bee522-d151-441c-8905-96f4078ae837,nashville sound,Outros/Nao classificado,genre,0.16666666666666666
+11bee522-d151-441c-8905-96f4078ae837,pop,Pop,genre,0.16666666666666666
+11bee522-d151-441c-8905-96f4078ae837,rock and roll,Rock,genre,0.16666666666666666
+11bee522-d151-441c-8905-96f4078ae837,traditional country,Country/Folk,genre,0.16666666666666666
+137b53e7-57e3-4a07-85e3-fcf733ae0a0d,classic rock,Rock,genre,0.25
+137b53e7-57e3-4a07-85e3-fcf733ae0a0d,pop,Pop,genre,0.25
+137b53e7-57e3-4a07-85e3-fcf733ae0a0d,rock,Rock,genre,0.25
+137b53e7-57e3-4a07-85e3-fcf733ae0a0d,rock and roll,Rock,genre,0.25
+158aba27-27d8-44c4-8b77-05639611270d,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,funk,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,motown,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,pop soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,progressive soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,smooth soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+158aba27-27d8-44c4-8b77-05639611270d,soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+1631b4ff-3c63-4f08-999c-d6c5e572eb71,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.5
+1631b4ff-3c63-4f08-999c-d6c5e572eb71,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.5
+18c7a775-d738-446e-96b9-db2ceb5473ac,classic country,Country/Folk,genre,0.3333333333333333
+18c7a775-d738-446e-96b9-db2ceb5473ac,contemporary country,Country/Folk,genre,0.3333333333333333
+18c7a775-d738-446e-96b9-db2ceb5473ac,country,Country/Folk,genre,0.3333333333333333
+19a57520-a314-4656-bc2f-8be8d014dd13,country,Country/Folk,genre,0.5
+19a57520-a314-4656-bc2f-8be8d014dd13,pop,Pop,genre,0.5
+1a388ffb-bef5-46c4-96cb-4656b0016eb2,pop,Pop,genre,1.0
+1c196161-5683-403e-aa04-39c2371d8d76,electronic,Eletronica/Dance,genre,0.2
+1c196161-5683-403e-aa04-39c2371d8d76,pop,Pop,genre,0.2
+1c196161-5683-403e-aa04-39c2371d8d76,quiet storm,Outros/Nao classificado,genre,0.2
+1c196161-5683-403e-aa04-39c2371d8d76,r&b,R&B/Soul,genre,0.2
+1c196161-5683-403e-aa04-39c2371d8d76,soul,R&B/Soul,genre,0.2
+1c21d451-daac-4129-9f1b-8a231adfca5d,motown,R&B/Soul,genre,0.25
+1c21d451-daac-4129-9f1b-8a231adfca5d,r&b,R&B/Soul,genre,0.25
+1c21d451-daac-4129-9f1b-8a231adfca5d,rock and roll,Rock,genre,0.25
+1c21d451-daac-4129-9f1b-8a231adfca5d,soul,R&B/Soul,genre,0.25
+1c721171-6ecd-433f-8fac-336581fb5dba,bro-country,Country/Folk,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,contemporary country,Country/Folk,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,country,Country/Folk,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,country pop,Pop,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,pop,Pop,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,pop rock,Rock,genre,0.14285714285714285
+1c721171-6ecd-433f-8fac-336581fb5dba,rock,Rock,genre,0.14285714285714285
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,ballad,Outros/Nao classificado,genre,0.16666666666666666
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,contemporary r&b,R&B/Soul,genre,0.16666666666666666
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,dance-pop,Pop,genre,0.16666666666666666
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,pop,Pop,genre,0.16666666666666666
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,r&b,R&B/Soul,genre,0.16666666666666666
+1dfdf2b6-a5c5-463a-a8a6-3d70cb661793,soul,R&B/Soul,genre,0.16666666666666666
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,electronic,Eletronica/Dance,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,indie pop,Pop,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,indie rock,Rock,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,indietronica,Outros/Nao classificado,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,pop,Pop,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,psychedelic pop,Pop,artist_genre_fallback,0.14285714285714285
+1ecd6bce-4fe7-447b-9c32-5a659faeb250,psychedelic rock,Rock,artist_genre_fallback,0.14285714285714285
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,bro-country,Country/Folk,genre,0.16666666666666666
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,contemporary country,Country/Folk,genre,0.16666666666666666
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,country,Country/Folk,genre,0.16666666666666666
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,country gospel,Country/Folk,genre,0.16666666666666666
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,country pop,Pop,genre,0.16666666666666666
+209b66bf-f9ec-4ce9-8e55-49a96d87ca3f,pop rock,Rock,genre,0.16666666666666666
+2391a9a6-5807-4a86-a24e-f752ea0689a0,classic country,Country/Folk,genre,0.25
+2391a9a6-5807-4a86-a24e-f752ea0689a0,country,Country/Folk,genre,0.25
+2391a9a6-5807-4a86-a24e-f752ea0689a0,honky tonk,Outros/Nao classificado,genre,0.25
+2391a9a6-5807-4a86-a24e-f752ea0689a0,traditional country,Country/Folk,genre,0.25
+240d091b-aedf-4a38-8d6d-f7ef5ee24e94,classic country,Country/Folk,genre,0.3333333333333333
+240d091b-aedf-4a38-8d6d-f7ef5ee24e94,country,Country/Folk,genre,0.3333333333333333
+240d091b-aedf-4a38-8d6d-f7ef5ee24e94,nashville sound,Outros/Nao classificado,genre,0.3333333333333333
+2602e97e-1054-4f8e-be98-a5d3a929535a,blue-eyed soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,pop,Pop,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,pop soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+2602e97e-1054-4f8e-be98-a5d3a929535a,soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+27802d8b-82bf-448d-9101-4fdd3b1966b2,piano rock,Rock,artist_genre_fallback,0.25
+27802d8b-82bf-448d-9101-4fdd3b1966b2,pop,Pop,artist_genre_fallback,0.25
+27802d8b-82bf-448d-9101-4fdd3b1966b2,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.25
+27802d8b-82bf-448d-9101-4fdd3b1966b2,soul,R&B/Soul,artist_genre_fallback,0.25
+293aabdb-baa7-40e5-a6e7-d04ca98dd34c,disco,Eletronica/Dance,artist_genre_fallback,0.5
+293aabdb-baa7-40e5-a6e7-d04ca98dd34c,pop,Pop,artist_genre_fallback,0.5
+2957cddf-12cb-4b51-9331-b9afc737c6b6,country pop,Pop,artist_genre_fallback,0.2
+2957cddf-12cb-4b51-9331-b9afc737c6b6,pop,Pop,artist_genre_fallback,0.2
+2957cddf-12cb-4b51-9331-b9afc737c6b6,pop rock,Rock,artist_genre_fallback,0.2
+2957cddf-12cb-4b51-9331-b9afc737c6b6,rock,Rock,artist_genre_fallback,0.2
+2957cddf-12cb-4b51-9331-b9afc737c6b6,soft rock,Rock,artist_genre_fallback,0.2
+29c316fa-fb03-486c-a406-013d663cba0e,bluegrass,Country/Folk,genre,0.2
+29c316fa-fb03-486c-a406-013d663cba0e,classic country,Country/Folk,genre,0.2
+29c316fa-fb03-486c-a406-013d663cba0e,contemporary country,Country/Folk,genre,0.2
+29c316fa-fb03-486c-a406-013d663cba0e,country,Country/Folk,genre,0.2
+29c316fa-fb03-486c-a406-013d663cba0e,country rock,Rock,genre,0.2
+2c05aae6-6a9d-46d3-8793-8876affc083e,contemporary country,Country/Folk,genre,0.25
+2c05aae6-6a9d-46d3-8793-8876affc083e,country,Country/Folk,genre,0.25
+2c05aae6-6a9d-46d3-8793-8876affc083e,country pop,Pop,genre,0.25
+2c05aae6-6a9d-46d3-8793-8876affc083e,country rock,Rock,genre,0.25
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,alternative pop,Pop,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,alternative rock,Rock,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,art pop,Pop,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,chamber pop,Pop,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,downtempo,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,electronic,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,electronica,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,indie pop,Pop,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,indie rock,Rock,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,indietronica,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,pop,Pop,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,rock,Rock,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+2dbacc9b-c211-4e6a-bd94-5abdedf8cf99,trip hop,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,alternative rock,Rock,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,electropop,Pop,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,funk rock,R&B/Soul,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,hard rock,Rock,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,pop rock,Rock,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,post-grunge,Rock,artist_genre_fallback,0.14285714285714285
+2ed6fc27-9186-4aa8-9d90-2dfec0326998,rock,Rock,artist_genre_fallback,0.14285714285714285
+302ea07a-a7a0-4c03-80ae-b53186392216,contemporary r&b,R&B/Soul,genre,0.5
+302ea07a-a7a0-4c03-80ae-b53186392216,neo soul,R&B/Soul,genre,0.5
+3065cb7a-f0ef-4117-b1d0-3ce32cdf03ab,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.5
+3065cb7a-f0ef-4117-b1d0-3ce32cdf03ab,soul,R&B/Soul,artist_genre_fallback,0.5
+33e56580-0062-4142-904f-073a2f7d2714,country,Country/Folk,artist_genre_fallback,0.5
+33e56580-0062-4142-904f-073a2f7d2714,country pop,Pop,artist_genre_fallback,0.5
+3452f1e9-220f-459a-ade4-ad4a15639760,contemporary country,Country/Folk,genre,0.16666666666666666
+3452f1e9-220f-459a-ade4-ad4a15639760,country,Country/Folk,genre,0.16666666666666666
+3452f1e9-220f-459a-ade4-ad4a15639760,country pop,Pop,genre,0.16666666666666666
+3452f1e9-220f-459a-ade4-ad4a15639760,pop,Pop,genre,0.16666666666666666
+3452f1e9-220f-459a-ade4-ad4a15639760,pop rock,Rock,genre,0.16666666666666666
+3452f1e9-220f-459a-ade4-ad4a15639760,rock,Rock,genre,0.16666666666666666
+34677476-498f-4f1e-8897-c049d3d8a255,country,Country/Folk,genre,0.5
+34677476-498f-4f1e-8897-c049d3d8a255,schlager,Outros/Nao classificado,genre,0.5
+351be192-c3b5-47e6-bac4-6d895cee896d,alternative hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,alternative r&b,R&B/Soul,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,conscious hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,contemporary r&b,R&B/Soul,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,dance,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,disco,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,electronic,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,future bass,Outros/Nao classificado,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,gangsta rap,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,hardcore hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,house,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,jazz,Jazz/Blues,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,jazz rap,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,neo soul,R&B/Soul,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,pop,Pop,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,r&b,R&B/Soul,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,soul,R&B/Soul,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,trap,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+351be192-c3b5-47e6-bac4-6d895cee896d,west coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,blues,Jazz/Blues,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,classic rock,Rock,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,pop,Pop,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,pop rock,Rock,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,r&b,R&B/Soul,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,rock,Rock,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,rock and roll,Rock,genre,0.125
+35a80fe5-10d1-4ab3-94a9-9d21fef795cf,rockabilly,Rock,genre,0.125
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,contemporary r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,dance,Eletronica/Dance,artist_genre_fallback,0.16666666666666666
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,pop,Pop,artist_genre_fallback,0.16666666666666666
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.16666666666666666
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+35d624ed-33ca-4d3b-b17c-5ef9a278ef9e,soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+38b3510d-9c56-4be4-9c61-597be03261ec,classic country,Country/Folk,genre,0.2
+38b3510d-9c56-4be4-9c61-597be03261ec,country,Country/Folk,genre,0.2
+38b3510d-9c56-4be4-9c61-597be03261ec,honky tonk,Outros/Nao classificado,genre,0.2
+38b3510d-9c56-4be4-9c61-597be03261ec,pop,Pop,genre,0.2
+38b3510d-9c56-4be4-9c61-597be03261ec,traditional country,Country/Folk,genre,0.2
+393c0ba8-67a3-4cbd-a2e7-15453e794765,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,neo soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,pop soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+393c0ba8-67a3-4cbd-a2e7-15453e794765,soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+399e19c1-04bd-4e25-aad8-2aa675c043d1,pop,Pop,genre,0.5
+399e19c1-04bd-4e25-aad8-2aa675c043d1,rock,Rock,genre,0.5
+3a93cee1-4393-4d84-9a79-e085b1dfed16,r&b,R&B/Soul,artist_genre_fallback,0.5
+3a93cee1-4393-4d84-9a79-e085b1dfed16,rock and roll,Rock,artist_genre_fallback,0.5
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,britpop,Pop,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,classic rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,experimental rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,folk rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,mainstream rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,merseybeat,Outros/Nao classificado,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,pop,Pop,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,pop rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,psychedelic pop,Pop,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,psychedelic rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,rock,Rock,artist_genre_fallback,0.08333333333333333
+3c4febdb-e308-4fa9-b0b8-bc969aa7c16a,rock and roll,Rock,artist_genre_fallback,0.08333333333333333
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,disco,Eletronica/Dance,genre,0.16666666666666666
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,funk,R&B/Soul,genre,0.16666666666666666
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,motown,R&B/Soul,genre,0.16666666666666666
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,pop,Pop,genre,0.16666666666666666
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,r&b,R&B/Soul,genre,0.16666666666666666
+3c67fd06-dc5c-47fb-bcc5-b34fff82d9f1,soul,R&B/Soul,genre,0.16666666666666666
+3dddc2c4-30c3-4e59-a8e2-86ad6715ad24,new wave,Outros/Nao classificado,genre,1.0
+3e9154d4-e621-4df0-bff2-6fc609db99c2,country,Country/Folk,genre,1.0
+3fe7d088-e69a-42c8-aafd-552783313dc8,funk,R&B/Soul,genre,0.3333333333333333
+3fe7d088-e69a-42c8-aafd-552783313dc8,r&b,R&B/Soul,genre,0.3333333333333333
+3fe7d088-e69a-42c8-aafd-552783313dc8,soul,R&B/Soul,genre,0.3333333333333333
+40039967-77d5-49e5-972b-b6668f0a895b,ballad,Outros/Nao classificado,artist_genre_fallback,0.16666666666666666
+40039967-77d5-49e5-972b-b6668f0a895b,disco,Eletronica/Dance,artist_genre_fallback,0.16666666666666666
+40039967-77d5-49e5-972b-b6668f0a895b,easy listening,Vocal/Tradicional,artist_genre_fallback,0.16666666666666666
+40039967-77d5-49e5-972b-b6668f0a895b,pop,Pop,artist_genre_fallback,0.16666666666666666
+40039967-77d5-49e5-972b-b6668f0a895b,soft rock,Rock,artist_genre_fallback,0.16666666666666666
+40039967-77d5-49e5-972b-b6668f0a895b,traditional pop,Pop,artist_genre_fallback,0.16666666666666666
+416de361-58ea-43d7-9303-6b793db19115,2008 universal fire victim,Outros/Nao classificado,artist_positive_tag_fallback,1.0
+4452ec7a-c627-4425-b064-5a5ebf5dc6d6,country,Country/Folk,artist_genre_fallback,0.5
+4452ec7a-c627-4425-b064-5a5ebf5dc6d6,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.5
+455743f5-efe5-4597-8414-e42cb688f33c,classic country,Country/Folk,genre,0.3333333333333333
+455743f5-efe5-4597-8414-e42cb688f33c,contemporary country,Country/Folk,genre,0.3333333333333333
+455743f5-efe5-4597-8414-e42cb688f33c,country,Country/Folk,genre,0.3333333333333333
+456c639d-fdbb-4d47-82f9-4b1029cdfb92,dance-pop,Pop,genre,0.2
+456c639d-fdbb-4d47-82f9-4b1029cdfb92,disco,Eletronica/Dance,genre,0.2
+456c639d-fdbb-4d47-82f9-4b1029cdfb92,pop,Pop,genre,0.2
+456c639d-fdbb-4d47-82f9-4b1029cdfb92,pop rock,Rock,genre,0.2
+456c639d-fdbb-4d47-82f9-4b1029cdfb92,rock,Rock,genre,0.2
+46e9f1af-99f2-4bc9-b26a-72b9e079d4a8,big band,Outros/Nao classificado,genre,0.3333333333333333
+46e9f1af-99f2-4bc9-b26a-72b9e079d4a8,jazz,Jazz/Blues,genre,0.3333333333333333
+46e9f1af-99f2-4bc9-b26a-72b9e079d4a8,swing,Jazz/Blues,genre,0.3333333333333333
+47ea774f-330b-4041-a65c-6dec3d8dd8ce,2008 universal fire victim,Outros/Nao classificado,artist_positive_tag_fallback,1.0
+4855f9bc-1189-4915-aeba-1871cf6016c9,ambient,Outros/Nao classificado,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,deep soul,R&B/Soul,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,gospel,Gospel/Religiosa,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,jazz,Jazz/Blues,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,motown,R&B/Soul,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,pop,Pop,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,r&b,R&B/Soul,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,rock,Rock,genre,0.1111111111111111
+4855f9bc-1189-4915-aeba-1871cf6016c9,soul,R&B/Soul,genre,0.1111111111111111
+489537c7-fede-404c-adcd-ff2ab3fcf470,contemporary r&b,R&B/Soul,genre,0.25
+489537c7-fede-404c-adcd-ff2ab3fcf470,motown,R&B/Soul,genre,0.25
+489537c7-fede-404c-adcd-ff2ab3fcf470,r&b,R&B/Soul,genre,0.25
+489537c7-fede-404c-adcd-ff2ab3fcf470,soul,R&B/Soul,genre,0.25
+49ea54dd-f8fe-4bd3-954a-ce72a34d9033,country,Country/Folk,artist_genre_fallback,0.5
+49ea54dd-f8fe-4bd3-954a-ce72a34d9033,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.5
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,east coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,funk rock,R&B/Soul,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,new jack swing,Jazz/Blues,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+4cbd3f47-e2fd-4ea7-a5c3-03bccc5bef97,soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+4d1bb5a1-14ba-438d-b96d-070704f400f5,alternative hip hop,Hip-Hop/Rap,genre,0.25
+4d1bb5a1-14ba-438d-b96d-070704f400f5,country,Country/Folk,genre,0.25
+4d1bb5a1-14ba-438d-b96d-070704f400f5,country rap,Hip-Hop/Rap,genre,0.25
+4d1bb5a1-14ba-438d-b96d-070704f400f5,pop,Pop,genre,0.25
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,contemporary country,Country/Folk,artist_genre_fallback,0.16666666666666666
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,country,Country/Folk,artist_genre_fallback,0.16666666666666666
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,country pop,Pop,artist_genre_fallback,0.16666666666666666
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,country rock,Rock,artist_genre_fallback,0.16666666666666666
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,pop,Pop,artist_genre_fallback,0.16666666666666666
+4f37a1e0-8298-4610-8cf8-206b9d0fd372,pop rock,Rock,artist_genre_fallback,0.16666666666666666
+533aed77-299c-40b8-857d-c8ff3bd1bc61,country,Country/Folk,artist_genre_fallback,1.0
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,ballad,Outros/Nao classificado,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,classic rock,Rock,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,country,Country/Folk,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,country pop,Pop,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,electronic,Eletronica/Dance,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,pop,Pop,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,rock,Rock,genre,0.125
+5374bc0b-ef22-4c1e-9dea-70e780d3f4c6,synth-pop,Pop,genre,0.125
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,arena rock,Rock,genre,0.16666666666666666
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,pop,Pop,genre,0.16666666666666666
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,rock,Rock,genre,0.16666666666666666
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,rock and roll,Rock,genre,0.16666666666666666
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,soft rock,Rock,genre,0.16666666666666666
+537e3ba4-ab97-4e8f-aad9-26b82b91c4e6,soul,R&B/Soul,genre,0.16666666666666666
+55c10165-0a6d-4f63-820b-3c48e7d28e69,classic country,Country/Folk,genre,0.5
+55c10165-0a6d-4f63-820b-3c48e7d28e69,country,Country/Folk,genre,0.5
+56145b57-f613-471e-b873-40a1c75c89aa,bubblegum pop,Pop,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,contemporary r&b,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,disco,Eletronica/Dance,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,funk,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,motown,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,philly soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,pop,Pop,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,pop soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,r&b,R&B/Soul,artist_genre_fallback,0.09090909090909091
+56145b57-f613-471e-b873-40a1c75c89aa,soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+58888487-655f-49a0-9b9b-46c287c10ccb,easy listening,Vocal/Tradicional,artist_genre_fallback,0.5
+58888487-655f-49a0-9b9b-46c287c10ccb,jazz,Jazz/Blues,artist_genre_fallback,0.5
+5c64c5cf-8fb1-4a07-8f31-15132515310b,new wave,Outros/Nao classificado,genre,0.25
+5c64c5cf-8fb1-4a07-8f31-15132515310b,pop,Pop,genre,0.25
+5c64c5cf-8fb1-4a07-8f31-15132515310b,pop rock,Rock,genre,0.25
+5c64c5cf-8fb1-4a07-8f31-15132515310b,rock,Rock,genre,0.25
+5c7799f3-094d-4a00-a5cc-b75cde39b268,christmas music,Outros/Nao classificado,artist_genre_fallback,0.25
+5c7799f3-094d-4a00-a5cc-b75cde39b268,dance-pop,Pop,artist_genre_fallback,0.25
+5c7799f3-094d-4a00-a5cc-b75cde39b268,pop,Pop,artist_genre_fallback,0.25
+5c7799f3-094d-4a00-a5cc-b75cde39b268,synth-pop,Pop,artist_genre_fallback,0.25
+5d4c31f8-3db0-41b3-a107-50a90d542925,ballad,Outros/Nao classificado,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,contemporary country,Country/Folk,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,country,Country/Folk,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,country pop,Pop,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,country rock,Rock,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,pop,Pop,genre,0.14285714285714285
+5d4c31f8-3db0-41b3-a107-50a90d542925,pop rock,Rock,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,classic rock,Rock,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,disco,Eletronica/Dance,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,electronic,Eletronica/Dance,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,funk,R&B/Soul,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,pop,Pop,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,r&b,R&B/Soul,genre,0.14285714285714285
+5e126fb7-6ca2-4400-b9b2-92f35ccac5f0,soul,R&B/Soul,genre,0.14285714285714285
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,aor,Outros/Nao classificado,genre,0.16666666666666666
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,classic rock,Rock,genre,0.16666666666666666
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,pop,Pop,genre,0.16666666666666666
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,pop rock,Rock,genre,0.16666666666666666
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,rock,Rock,genre,0.16666666666666666
+5ecbee43-6073-46dd-a54b-0b2f27cbf89b,soft rock,Rock,genre,0.16666666666666666
+5f0ff901-922e-44ce-832e-7d126eaa9f14,ambient,Outros/Nao classificado,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,easy listening,Vocal/Tradicional,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,electronic,Eletronica/Dance,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,funk,R&B/Soul,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,jazz,Jazz/Blues,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,mainstream rock,Rock,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,motown,R&B/Soul,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,pop,Pop,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,pop soul,R&B/Soul,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,r&b,R&B/Soul,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,smooth soul,R&B/Soul,genre,0.08333333333333333
+5f0ff901-922e-44ce-832e-7d126eaa9f14,soul,R&B/Soul,genre,0.08333333333333333
+5fc04e0f-58bc-4860-99a8-3390652499d4,latin,Latina,artist_genre_fallback,0.5
+5fc04e0f-58bc-4860-99a8-3390652499d4,mambo,Outros/Nao classificado,artist_genre_fallback,0.5
+6134daa4-b9ac-467b-9adf-70a91db328e3,christmas music,Outros/Nao classificado,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,easy listening,Vocal/Tradicional,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,jazz,Jazz/Blues,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,pop,Pop,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,r&b,R&B/Soul,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,swing,Jazz/Blues,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,traditional pop,Pop,artist_genre_fallback,0.125
+6134daa4-b9ac-467b-9adf-70a91db328e3,vocal jazz,Jazz/Blues,artist_genre_fallback,0.125
+6440ac63-08e2-441b-97a3-bb5254571908,soul,R&B/Soul,artist_genre_fallback,1.0
+64a5a892-dfc3-45f9-a326-925803f3ae3b,classic rock,Rock,genre,0.3333333333333333
+64a5a892-dfc3-45f9-a326-925803f3ae3b,rock,Rock,genre,0.3333333333333333
+64a5a892-dfc3-45f9-a326-925803f3ae3b,rock and roll,Rock,genre,0.3333333333333333
+663f8b0e-1341-4adc-9c62-f2de8f0a1870,country,Country/Folk,genre,1.0
+66cd91b8-6e91-442a-ab53-5301c774df2e,country soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+66cd91b8-6e91-442a-ab53-5301c774df2e,pop,Pop,artist_genre_fallback,0.16666666666666666
+66cd91b8-6e91-442a-ab53-5301c774df2e,r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+66cd91b8-6e91-442a-ab53-5301c774df2e,soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+66cd91b8-6e91-442a-ab53-5301c774df2e,southern soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+66cd91b8-6e91-442a-ab53-5301c774df2e,traditional pop,Pop,artist_genre_fallback,0.16666666666666666
+67b76dfb-7723-4d88-a57f-bab07ea1b987,doo-wop,Vocal/Tradicional,artist_genre_fallback,1.0
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,ballad,Outros/Nao classificado,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,contemporary r&b,R&B/Soul,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,disco,Eletronica/Dance,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,funk,R&B/Soul,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,motown,R&B/Soul,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,pop,Pop,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,pop rock,Rock,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,pop soul,R&B/Soul,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,r&b,R&B/Soul,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,rock,Rock,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,soft rock,Rock,genre,0.08333333333333333
+6823d79c-0bd7-469e-9577-8d568c4ce7c0,soul,R&B/Soul,genre,0.08333333333333333
+685690ec-b05f-494b-9708-f0a8e86e06e5,baroque pop,Pop,artist_genre_fallback,0.2
+685690ec-b05f-494b-9708-f0a8e86e06e5,blue-eyed soul,R&B/Soul,artist_genre_fallback,0.2
+685690ec-b05f-494b-9708-f0a8e86e06e5,pop,Pop,artist_genre_fallback,0.2
+685690ec-b05f-494b-9708-f0a8e86e06e5,pop rock,Rock,artist_genre_fallback,0.2
+685690ec-b05f-494b-9708-f0a8e86e06e5,pop soul,R&B/Soul,artist_genre_fallback,0.2
+6a069f62-90f1-4450-b593-40ca367f6410,contemporary country,Country/Folk,genre,0.2
+6a069f62-90f1-4450-b593-40ca367f6410,country,Country/Folk,genre,0.2
+6a069f62-90f1-4450-b593-40ca367f6410,country pop,Pop,genre,0.2
+6a069f62-90f1-4450-b593-40ca367f6410,country rock,Rock,genre,0.2
+6a069f62-90f1-4450-b593-40ca367f6410,rock,Rock,genre,0.2
+6c342f34-1440-4639-8652-0511f32d2bcc,contemporary country,Country/Folk,genre,0.5
+6c342f34-1440-4639-8652-0511f32d2bcc,country,Country/Folk,genre,0.5
+6d9ab344-7f4b-4122-ba7e-8604b5f0b615,doo-wop,Vocal/Tradicional,genre,0.25
+6d9ab344-7f4b-4122-ba7e-8604b5f0b615,r&b,R&B/Soul,genre,0.25
+6d9ab344-7f4b-4122-ba7e-8604b5f0b615,rock and roll,Rock,genre,0.25
+6d9ab344-7f4b-4122-ba7e-8604b5f0b615,soul,R&B/Soul,genre,0.25
+70469934-3b39-4536-984d-f704c5e94c4d,pop,Pop,artist_genre_fallback,0.3333333333333333
+70469934-3b39-4536-984d-f704c5e94c4d,pop rock,Rock,artist_genre_fallback,0.3333333333333333
+70469934-3b39-4536-984d-f704c5e94c4d,soft rock,Rock,artist_genre_fallback,0.3333333333333333
+71208e4c-9625-406e-9391-2de976770f48,classic country,Country/Folk,genre,0.2
+71208e4c-9625-406e-9391-2de976770f48,contemporary country,Country/Folk,genre,0.2
+71208e4c-9625-406e-9391-2de976770f48,country,Country/Folk,genre,0.2
+71208e4c-9625-406e-9391-2de976770f48,neo-traditional country,Country/Folk,genre,0.2
+71208e4c-9625-406e-9391-2de976770f48,traditional country,Country/Folk,genre,0.2
+72aaaf4e-899c-48a8-b58a-7a429cfbf2e6,flamenco pop,Pop,artist_genre_fallback,0.25
+72aaaf4e-899c-48a8-b58a-7a429cfbf2e6,latin,Latina,artist_genre_fallback,0.25
+72aaaf4e-899c-48a8-b58a-7a429cfbf2e6,rumba flamenca,Outros/Nao classificado,artist_genre_fallback,0.25
+72aaaf4e-899c-48a8-b58a-7a429cfbf2e6,sevillanas,Outros/Nao classificado,artist_genre_fallback,0.25
+73d57d84-6316-4b5d-b9ba-9706139851b8,ballad,Outros/Nao classificado,genre,0.16666666666666666
+73d57d84-6316-4b5d-b9ba-9706139851b8,blues,Jazz/Blues,genre,0.16666666666666666
+73d57d84-6316-4b5d-b9ba-9706139851b8,doo-wop,Vocal/Tradicional,genre,0.16666666666666666
+73d57d84-6316-4b5d-b9ba-9706139851b8,pop,Pop,genre,0.16666666666666666
+73d57d84-6316-4b5d-b9ba-9706139851b8,r&b,R&B/Soul,genre,0.16666666666666666
+73d57d84-6316-4b5d-b9ba-9706139851b8,rock and roll,Rock,genre,0.16666666666666666
+74c0e607-2b26-44fb-a461-dc6ea8850a38,classic country,Country/Folk,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,country,Country/Folk,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,country rock,Rock,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,folk rock,Rock,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,outlaw country,Country/Folk,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,progressive country,Country/Folk,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,rock,Rock,genre,0.125
+74c0e607-2b26-44fb-a461-dc6ea8850a38,traditional country,Country/Folk,genre,0.125
+75e2f765-6262-4b07-929f-634b45387961,contemporary r&b,R&B/Soul,artist_genre_fallback,0.25
+75e2f765-6262-4b07-929f-634b45387961,new jack swing,Jazz/Blues,artist_genre_fallback,0.25
+75e2f765-6262-4b07-929f-634b45387961,pop soul,R&B/Soul,artist_genre_fallback,0.25
+75e2f765-6262-4b07-929f-634b45387961,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.25
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,alternative rock,Rock,artist_genre_fallback,0.16666666666666666
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,country,Country/Folk,artist_genre_fallback,0.16666666666666666
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,pop,Pop,artist_genre_fallback,0.16666666666666666
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,pop soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,rock,Rock,artist_genre_fallback,0.16666666666666666
+77a8a424-4c5e-4516-a411-bebf52e9f4d2,soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+77b7c12c-a160-4d5e-b367-adbb25f701bd,contemporary folk,Country/Folk,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,folk,Country/Folk,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,folk pop,Pop,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,folk rock,Rock,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,pop,Pop,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,rock,Rock,artist_genre_fallback,0.14285714285714285
+77b7c12c-a160-4d5e-b367-adbb25f701bd,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.14285714285714285
+78a0e519-891e-4e71-9b0d-068af47e5c3d,frat rock,Rock,genre,0.2
+78a0e519-891e-4e71-9b0d-068af47e5c3d,garage rock,Rock,genre,0.2
+78a0e519-891e-4e71-9b0d-068af47e5c3d,pop,Pop,genre,0.2
+78a0e519-891e-4e71-9b0d-068af47e5c3d,rock,Rock,genre,0.2
+78a0e519-891e-4e71-9b0d-068af47e5c3d,rock and roll,Rock,genre,0.2
+7b0b9016-59c5-4a83-9bcc-a6051453e422,classic rock,Rock,genre,0.3333333333333333
+7b0b9016-59c5-4a83-9bcc-a6051453e422,pop,Pop,genre,0.3333333333333333
+7b0b9016-59c5-4a83-9bcc-a6051453e422,rock,Rock,genre,0.3333333333333333
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,alternative r&b,R&B/Soul,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,contemporary r&b,R&B/Soul,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,electronic,Eletronica/Dance,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,neo soul,R&B/Soul,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,pop,Pop,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,r&b,R&B/Soul,artist_genre_fallback,0.125
+7b9e39be-cfd7-4cc6-a047-d2b785b25b8f,soul,R&B/Soul,artist_genre_fallback,0.125
+7bc3d832-09fb-4e57-a266-fd8cfa15b6f3,hip hop,Hip-Hop/Rap,genre,0.5
+7bc3d832-09fb-4e57-a266-fd8cfa15b6f3,pop rap,Hip-Hop/Rap,genre,0.5
+7c4361a4-7737-4b0c-aaf2-350fe0420417,big band,Outros/Nao classificado,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,country,Country/Folk,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,easy listening,Vocal/Tradicional,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,jazz,Jazz/Blues,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,latin,Latina,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,pop,Pop,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,rock,Rock,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,rock and roll,Rock,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,swing,Jazz/Blues,artist_genre_fallback,0.1
+7c4361a4-7737-4b0c-aaf2-350fe0420417,traditional pop,Pop,artist_genre_fallback,0.1
+7cf88727-b8b4-4cde-97e0-b448b9c09f69,country pop,Pop,genre,0.25
+7cf88727-b8b4-4cde-97e0-b448b9c09f69,electronic,Eletronica/Dance,genre,0.25
+7cf88727-b8b4-4cde-97e0-b448b9c09f69,pop,Pop,genre,0.25
+7cf88727-b8b4-4cde-97e0-b448b9c09f69,progressive house,Eletronica/Dance,genre,0.25
+7d534005-39eb-4220-b1c9-f0b7ad44c04d,easy listening,Vocal/Tradicional,genre,0.3333333333333333
+7d534005-39eb-4220-b1c9-f0b7ad44c04d,jazz,Jazz/Blues,genre,0.3333333333333333
+7d534005-39eb-4220-b1c9-f0b7ad44c04d,pop,Pop,genre,0.3333333333333333
+7ebab115-254a-4ec9-ad32-5052ab13d348,baroque pop,Pop,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,classic rock,Rock,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,pop,Pop,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,pop rock,Rock,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,progressive pop,Pop,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,psychedelic pop,Pop,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,rock,Rock,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,sunshine pop,Pop,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,surf rock,Rock,artist_genre_fallback,0.1
+7ebab115-254a-4ec9-ad32-5052ab13d348,vocal surf,Vocal/Tradicional,artist_genre_fallback,0.1
+7f891ebc-ccd6-475b-8155-1fdeff884b43,contemporary country,Country/Folk,artist_genre_fallback,0.25
+7f891ebc-ccd6-475b-8155-1fdeff884b43,country,Country/Folk,artist_genre_fallback,0.25
+7f891ebc-ccd6-475b-8155-1fdeff884b43,country pop,Pop,artist_genre_fallback,0.25
+7f891ebc-ccd6-475b-8155-1fdeff884b43,pop,Pop,artist_genre_fallback,0.25
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,classic country,Country/Folk,genre,0.16666666666666666
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,country,Country/Folk,genre,0.16666666666666666
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,honky tonk,Outros/Nao classificado,genre,0.16666666666666666
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,nashville sound,Outros/Nao classificado,genre,0.16666666666666666
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,pop,Pop,genre,0.16666666666666666
+7fa98f8b-4fb3-4dd1-aa93-080b160a3062,traditional country,Country/Folk,genre,0.16666666666666666
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,big band,Outros/Nao classificado,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,blues,Jazz/Blues,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,jazz,Jazz/Blues,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,jump blues,Jazz/Blues,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,r&b,R&B/Soul,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,soul,R&B/Soul,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,swing,Jazz/Blues,genre,0.125
+7fe9d1a8-2a53-418c-ba60-3c5ffda81063,vocal jazz,Jazz/Blues,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,classic country,Country/Folk,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,contemporary country,Country/Folk,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,country,Country/Folk,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,country pop,Pop,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,country rock,Rock,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,neo-traditional country,Country/Folk,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,pop,Pop,genre,0.125
+84345a38-2a6d-45cc-8066-0cb551fdf615,traditional country,Country/Folk,genre,0.125
+85323b77-8fce-47a1-ab0d-2366c5300115,classic rock,Rock,genre,0.2
+85323b77-8fce-47a1-ab0d-2366c5300115,pop soul,R&B/Soul,genre,0.2
+85323b77-8fce-47a1-ab0d-2366c5300115,r&b,R&B/Soul,genre,0.2
+85323b77-8fce-47a1-ab0d-2366c5300115,rock,Rock,genre,0.2
+85323b77-8fce-47a1-ab0d-2366c5300115,soul,R&B/Soul,genre,0.2
+87229b01-9e92-4316-8f40-c97c442594ee,country,Country/Folk,genre,0.3333333333333333
+87229b01-9e92-4316-8f40-c97c442594ee,country pop,Pop,genre,0.3333333333333333
+87229b01-9e92-4316-8f40-c97c442594ee,neo-traditional country,Country/Folk,genre,0.3333333333333333
+881e6040-095a-449d-8c34-e8b3fca38cbd,pop,Pop,genre,1.0
+8da83864-2d67-4de6-adae-51e821629b69,alternative country,Country/Folk,genre,0.2
+8da83864-2d67-4de6-adae-51e821629b69,classic country,Country/Folk,genre,0.2
+8da83864-2d67-4de6-adae-51e821629b69,contemporary country,Country/Folk,genre,0.2
+8da83864-2d67-4de6-adae-51e821629b69,country,Country/Folk,genre,0.2
+8da83864-2d67-4de6-adae-51e821629b69,neo-traditional country,Country/Folk,genre,0.2
+8ec0cfb0-77db-4c9e-816c-22cf6f8c34b2,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.5
+8ec0cfb0-77db-4c9e-816c-22cf6f8c34b2,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.5
+8eeabc7e-25af-4f4a-a035-ed01c8a08bbb,contemporary country,Country/Folk,artist_genre_fallback,0.25
+8eeabc7e-25af-4f4a-a035-ed01c8a08bbb,country,Country/Folk,artist_genre_fallback,0.25
+8eeabc7e-25af-4f4a-a035-ed01c8a08bbb,country pop,Pop,artist_genre_fallback,0.25
+8eeabc7e-25af-4f4a-a035-ed01c8a08bbb,pop,Pop,artist_genre_fallback,0.25
+8f3bb719-ed33-4d2a-8e3c-4400d7c8bfed,disco,Eletronica/Dance,genre,0.25
+8f3bb719-ed33-4d2a-8e3c-4400d7c8bfed,pop,Pop,genre,0.25
+8f3bb719-ed33-4d2a-8e3c-4400d7c8bfed,rock,Rock,genre,0.25
+8f3bb719-ed33-4d2a-8e3c-4400d7c8bfed,soft rock,Rock,genre,0.25
+8fc91e1d-9ba4-4a02-94d5-d0077700a04b,contemporary r&b,R&B/Soul,genre,1.0
+9180a484-08fe-4e37-b756-defa8e4132d6,contemporary r&b,R&B/Soul,genre,0.3333333333333333
+9180a484-08fe-4e37-b756-defa8e4132d6,dancehall,Eletronica/Dance,genre,0.3333333333333333
+9180a484-08fe-4e37-b756-defa8e4132d6,pop rap,Hip-Hop/Rap,genre,0.3333333333333333
+91d83881-7ce8-47bf-a594-132d5e149ec9,deep soul,R&B/Soul,artist_genre_fallback,0.2
+91d83881-7ce8-47bf-a594-132d5e149ec9,funk,R&B/Soul,artist_genre_fallback,0.2
+91d83881-7ce8-47bf-a594-132d5e149ec9,r&b,R&B/Soul,artist_genre_fallback,0.2
+91d83881-7ce8-47bf-a594-132d5e149ec9,soul,R&B/Soul,artist_genre_fallback,0.2
+91d83881-7ce8-47bf-a594-132d5e149ec9,southern soul,R&B/Soul,artist_genre_fallback,0.2
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,dance-pop,Pop,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,new jack swing,Jazz/Blues,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+9221a8fc-5e54-49db-8288-91a8fcbbd9e0,soul,R&B/Soul,artist_genre_fallback,0.14285714285714285
+93108e6a-1735-41c4-aba8-482460344161,blues,Jazz/Blues,genre,0.5
+93108e6a-1735-41c4-aba8-482460344161,country,Country/Folk,genre,0.5
+931f1b3c-c652-4208-9b66-563ab47ee114,classic country,Country/Folk,genre,0.25
+931f1b3c-c652-4208-9b66-563ab47ee114,contemporary country,Country/Folk,genre,0.25
+931f1b3c-c652-4208-9b66-563ab47ee114,country,Country/Folk,genre,0.25
+931f1b3c-c652-4208-9b66-563ab47ee114,neo-traditional country,Country/Folk,genre,0.25
+940b0e6b-b9c9-4736-9eda-46f577b37529,contemporary country,Country/Folk,genre,0.5
+940b0e6b-b9c9-4736-9eda-46f577b37529,country,Country/Folk,genre,0.5
+941e35aa-3ed6-441b-af1e-1f67f7597d74,classic country,Country/Folk,genre,0.5
+941e35aa-3ed6-441b-af1e-1f67f7597d74,country,Country/Folk,genre,0.5
+944ae9f7-5334-43d6-8a9e-8d9b9b5fb5ee,country,Country/Folk,artist_genre_fallback,0.5
+944ae9f7-5334-43d6-8a9e-8d9b9b5fb5ee,country pop,Pop,artist_genre_fallback,0.5
+9820e92e-1a79-4175-b7f9-cf5063b27536,bluegrass,Country/Folk,genre,0.3333333333333333
+9820e92e-1a79-4175-b7f9-cf5063b27536,contemporary country,Country/Folk,genre,0.3333333333333333
+9820e92e-1a79-4175-b7f9-cf5063b27536,country,Country/Folk,genre,0.3333333333333333
+99c6241b-4403-43d5-99e9-3708df649989,contemporary r&b,R&B/Soul,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,dance-pop,Pop,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,funk,R&B/Soul,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,pop,Pop,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,pop rock,Rock,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,psychedelic,Outros/Nao classificado,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,r&b,R&B/Soul,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,soul,R&B/Soul,genre,0.1111111111111111
+99c6241b-4403-43d5-99e9-3708df649989,synth funk,R&B/Soul,genre,0.1111111111111111
+9a9e3ca1-f750-4fbc-a363-bbc9168969dd,classic country,Country/Folk,genre,0.3333333333333333
+9a9e3ca1-f750-4fbc-a363-bbc9168969dd,country,Country/Folk,genre,0.3333333333333333
+9a9e3ca1-f750-4fbc-a363-bbc9168969dd,neo-traditional country,Country/Folk,genre,0.3333333333333333
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,blue-eyed soul,R&B/Soul,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,blues,Jazz/Blues,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,classic rock,Rock,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,pop,Pop,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,r&b,R&B/Soul,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,rock,Rock,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,rock and roll,Rock,genre,0.125
+9aa8bd61-65cd-4252-8634-8bdc1b97c20c,rockabilly,Rock,genre,0.125
+9b132f6e-79c4-48aa-b4c7-1a757aa82d11,country,Country/Folk,artist_genre_fallback,0.25
+9b132f6e-79c4-48aa-b4c7-1a757aa82d11,folk,Country/Folk,artist_genre_fallback,0.25
+9b132f6e-79c4-48aa-b4c7-1a757aa82d11,folk rock,Rock,artist_genre_fallback,0.25
+9b132f6e-79c4-48aa-b4c7-1a757aa82d11,soft rock,Rock,artist_genre_fallback,0.25
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,blue-eyed soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,neo soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,pop,Pop,artist_genre_fallback,0.16666666666666666
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,pop soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+9b7e22ed-fa95-41bc-b8b3-decc21ad87ec,soul,R&B/Soul,artist_genre_fallback,0.16666666666666666
+9c8df729-c213-45c5-8248-0a2d46fcd2cf,classic country,Country/Folk,genre,0.5
+9c8df729-c213-45c5-8248-0a2d46fcd2cf,country,Country/Folk,genre,0.5
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,alternative r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,dance-pop,Pop,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,hypnagogic pop,Pop,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,pop,Pop,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+9ce40394-cfc8-43fe-aa14-a36f61680cd3,synth-pop,Pop,artist_genre_fallback,0.14285714285714285
+9db05a6c-7fcc-4d8d-8ee0-2ea1bdd42217,hip-hop/rap,Hip-Hop/Rap,positive_tag_fallback,0.5
+9db05a6c-7fcc-4d8d-8ee0-2ea1bdd42217,party,Outros/Nao classificado,positive_tag_fallback,0.5
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,crunkcore,Outros/Nao classificado,artist_genre_fallback,0.16666666666666666
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,dance-pop,Pop,artist_genre_fallback,0.16666666666666666
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,electronic,Eletronica/Dance,artist_genre_fallback,0.16666666666666666
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,europop,Pop,artist_genre_fallback,0.16666666666666666
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,indie pop,Pop,artist_genre_fallback,0.16666666666666666
+9dfceeaa-6526-4ca2-a144-38fe4bff8c59,pop rock,Rock,artist_genre_fallback,0.16666666666666666
+9e477e8c-bb10-435e-8f60-84618baa42ed,classic country,Country/Folk,artist_genre_fallback,0.25
+9e477e8c-bb10-435e-8f60-84618baa42ed,country,Country/Folk,artist_genre_fallback,0.25
+9e477e8c-bb10-435e-8f60-84618baa42ed,traditional country,Country/Folk,artist_genre_fallback,0.25
+9e477e8c-bb10-435e-8f60-84618baa42ed,western swing,Jazz/Blues,artist_genre_fallback,0.25
+a1dbab9f-745b-40ac-b242-686a19217043,baroque pop,Pop,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,dance-pop,Pop,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,disco,Eletronica/Dance,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,folk,Country/Folk,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,folk pop,Pop,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,folk rock,Rock,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,pop,Pop,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,pop rock,Rock,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,rock,Rock,artist_genre_fallback,0.1
+a1dbab9f-745b-40ac-b242-686a19217043,soft rock,Rock,artist_genre_fallback,0.1
+a3d5b24a-63e9-4a30-aa6a-5261f993b205,contemporary country,Country/Folk,artist_genre_fallback,0.25
+a3d5b24a-63e9-4a30-aa6a-5261f993b205,country,Country/Folk,artist_genre_fallback,0.25
+a3d5b24a-63e9-4a30-aa6a-5261f993b205,country pop,Pop,artist_genre_fallback,0.25
+a3d5b24a-63e9-4a30-aa6a-5261f993b205,pop,Pop,artist_genre_fallback,0.25
+a5848184-c46b-4824-a0da-e785354e883c,soul,R&B/Soul,genre,1.0
+a7d0ec06-65c1-4c7b-9153-992a76b2ed62,pop,Pop,genre,0.5
+a7d0ec06-65c1-4c7b-9153-992a76b2ed62,rock,Rock,genre,0.5
+a87328ee-5151-429d-8bb6-6b609fa45767,country,Country/Folk,artist_genre_fallback,1.0
+a88ff43c-464c-4b21-b644-0ad319aecf60,ballad,Outros/Nao classificado,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,blue-eyed soul,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,contemporary r&b,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,dance-pop,Pop,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,dance-rock,Rock,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,jazz,Jazz/Blues,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,pop,Pop,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,pop rock,Rock,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,pop soul,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,r&b,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,smooth jazz,Jazz/Blues,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,smooth soul,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,soft rock,Rock,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,sophisti-pop,Pop,artist_genre_fallback,0.06666666666666667
+a88ff43c-464c-4b21-b644-0ad319aecf60,soul,R&B/Soul,artist_genre_fallback,0.06666666666666667
+a8f94947-990e-4985-b127-d20f1e97f60c,ballad,Outros/Nao classificado,genre,0.2
+a8f94947-990e-4985-b127-d20f1e97f60c,hip hop,Hip-Hop/Rap,genre,0.2
+a8f94947-990e-4985-b127-d20f1e97f60c,pop,Pop,genre,0.2
+a8f94947-990e-4985-b127-d20f1e97f60c,r&b,R&B/Soul,genre,0.2
+a8f94947-990e-4985-b127-d20f1e97f60c,soul,R&B/Soul,genre,0.2
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,contemporary country,Country/Folk,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,dance-pop,Pop,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,pop,Pop,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,r&b,R&B/Soul,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,reggaeton,Latina,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,teen pop,Pop,artist_genre_fallback,0.125
+a9adb57f-6812-4bd8-98e6-deadb328ebd3,tropical house,Eletronica/Dance,artist_genre_fallback,0.125
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,funk,R&B/Soul,genre,0.16666666666666666
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,jazz,Jazz/Blues,genre,0.16666666666666666
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,quiet storm,Outros/Nao classificado,genre,0.16666666666666666
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,r&b,R&B/Soul,genre,0.16666666666666666
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,rock,Rock,genre,0.16666666666666666
+a9fc5e7b-8e2e-4d79-99e4-fe2a5869d77d,soul,R&B/Soul,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,classic country,Country/Folk,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,contemporary country,Country/Folk,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,country,Country/Folk,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,country pop,Pop,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,country rock,Rock,genre,0.16666666666666666
+aa7e02a1-749d-4954-9fef-8b2642be4581,urban cowboy,Outros/Nao classificado,genre,0.16666666666666666
+aab83161-f70b-4538-b747-5de4c6042a62,ballad,Outros/Nao classificado,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,blues,Jazz/Blues,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,canción melódica,Outros/Nao classificado,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,country,Country/Folk,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,country pop,Pop,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,latin,Latina,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,latin ballad,Latina,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,outlaw country,Country/Folk,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,pop,Pop,artist_genre_fallback,0.1
+aab83161-f70b-4538-b747-5de4c6042a62,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.1
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,aor,Outros/Nao classificado,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,classic rock,Rock,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,hard rock,Rock,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,heartland rock,Rock,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,new wave,Outros/Nao classificado,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,pop rock,Rock,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,power pop,Pop,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,rock,Rock,artist_genre_fallback,0.1111111111111111
+acfb09b1-e7da-4901-ad08-db5a4414d9b8,soft rock,Rock,artist_genre_fallback,0.1111111111111111
+ad704170-12b0-4353-9805-aa1372bcda7f,indie rock,Rock,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,new wave,Outros/Nao classificado,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,pop rock,Rock,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,post-punk,Rock,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,punk,Rock,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,reggae rock,Rock,artist_genre_fallback,0.14285714285714285
+ad704170-12b0-4353-9805-aa1372bcda7f,rock,Rock,artist_genre_fallback,0.14285714285714285
+b1291a12-00b3-44e1-a6a0-6ddebed683ba,country,Country/Folk,artist_genre_fallback,0.2
+b1291a12-00b3-44e1-a6a0-6ddebed683ba,gospel,Gospel/Religiosa,artist_genre_fallback,0.2
+b1291a12-00b3-44e1-a6a0-6ddebed683ba,honky tonk,Outros/Nao classificado,artist_genre_fallback,0.2
+b1291a12-00b3-44e1-a6a0-6ddebed683ba,nashville sound,Outros/Nao classificado,artist_genre_fallback,0.2
+b1291a12-00b3-44e1-a6a0-6ddebed683ba,traditional country,Country/Folk,artist_genre_fallback,0.2
+b1395ec5-8736-4805-b1d3-3a252b97dd8d,jazz,Jazz/Blues,artist_genre_fallback,1.0
+b3384c19-483c-49ae-94d8-ec00ab56a25b,funk,R&B/Soul,genre,0.16666666666666666
+b3384c19-483c-49ae-94d8-ec00ab56a25b,gospel,Gospel/Religiosa,genre,0.16666666666666666
+b3384c19-483c-49ae-94d8-ec00ab56a25b,r&b,R&B/Soul,genre,0.16666666666666666
+b3384c19-483c-49ae-94d8-ec00ab56a25b,smooth soul,R&B/Soul,genre,0.16666666666666666
+b3384c19-483c-49ae-94d8-ec00ab56a25b,soul,R&B/Soul,genre,0.16666666666666666
+b3384c19-483c-49ae-94d8-ec00ab56a25b,southern soul,R&B/Soul,genre,0.16666666666666666
+b505ae2d-5471-482b-b61d-c9c03d797c48,alternative country,Country/Folk,genre,0.2
+b505ae2d-5471-482b-b61d-c9c03d797c48,contemporary country,Country/Folk,genre,0.2
+b505ae2d-5471-482b-b61d-c9c03d797c48,country,Country/Folk,genre,0.2
+b505ae2d-5471-482b-b61d-c9c03d797c48,country rock,Rock,genre,0.2
+b505ae2d-5471-482b-b61d-c9c03d797c48,rock,Rock,genre,0.2
+b75eb129-9131-49cb-b29f-569d86834d8e,jazz,Jazz/Blues,artist_genre_fallback,0.3333333333333333
+b75eb129-9131-49cb-b29f-569d86834d8e,r&b,R&B/Soul,artist_genre_fallback,0.3333333333333333
+b75eb129-9131-49cb-b29f-569d86834d8e,soul jazz,R&B/Soul,artist_genre_fallback,0.3333333333333333
+b7c757c7-c58f-40e1-9413-7e26bb05d8f9,contemporary country,Country/Folk,genre,0.2
+b7c757c7-c58f-40e1-9413-7e26bb05d8f9,country,Country/Folk,genre,0.2
+b7c757c7-c58f-40e1-9413-7e26bb05d8f9,country rock,Rock,genre,0.2
+b7c757c7-c58f-40e1-9413-7e26bb05d8f9,neo-traditional country,Country/Folk,genre,0.2
+b7c757c7-c58f-40e1-9413-7e26bb05d8f9,rock,Rock,genre,0.2
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,conscious hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,g-funk,R&B/Soul,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,gangsta rap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+b89abfbf-9ff3-4035-bea8-55b54c35cb69,west coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.14285714285714285
+b9801d4b-a555-4f59-8252-e570c6b926c9,alternative rock,Rock,artist_genre_fallback,0.16666666666666666
+b9801d4b-a555-4f59-8252-e570c6b926c9,pop rock,Rock,artist_genre_fallback,0.16666666666666666
+b9801d4b-a555-4f59-8252-e570c6b926c9,post-grunge,Rock,artist_genre_fallback,0.16666666666666666
+b9801d4b-a555-4f59-8252-e570c6b926c9,power pop,Pop,artist_genre_fallback,0.16666666666666666
+b9801d4b-a555-4f59-8252-e570c6b926c9,rock,Rock,artist_genre_fallback,0.16666666666666666
+b9801d4b-a555-4f59-8252-e570c6b926c9,soft rock,Rock,artist_genre_fallback,0.16666666666666666
+bcb3e8ad-b75b-4c41-bf13-22479f04eda2,country,Country/Folk,genre,0.5
+bcb3e8ad-b75b-4c41-bf13-22479f04eda2,country pop,Pop,genre,0.5
+bd0eeae3-736f-4db4-b6cf-18b4bece921c,hip hop,Hip-Hop/Rap,genre,0.25
+bd0eeae3-736f-4db4-b6cf-18b4bece921c,neo soul,R&B/Soul,genre,0.25
+bd0eeae3-736f-4db4-b6cf-18b4bece921c,r&b,R&B/Soul,genre,0.25
+bd0eeae3-736f-4db4-b6cf-18b4bece921c,soul,R&B/Soul,genre,0.25
+bd0fa06f-29b9-4e35-9ae1-15590473437e,classic country,Country/Folk,genre,0.3333333333333333
+bd0fa06f-29b9-4e35-9ae1-15590473437e,country,Country/Folk,genre,0.3333333333333333
+bd0fa06f-29b9-4e35-9ae1-15590473437e,nashville sound,Outros/Nao classificado,genre,0.3333333333333333
+bd6882bd-8810-430e-962c-c77c7041c9b5,country,Country/Folk,artist_genre_fallback,0.3333333333333333
+bd6882bd-8810-430e-962c-c77c7041c9b5,nashville sound,Outros/Nao classificado,artist_genre_fallback,0.3333333333333333
+bd6882bd-8810-430e-962c-c77c7041c9b5,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.3333333333333333
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,easy listening,Vocal/Tradicional,genre,0.16666666666666666
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,instrumental,Outros/Nao classificado,genre,0.16666666666666666
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,instrumental jazz,Jazz/Blues,genre,0.16666666666666666
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,jazz,Jazz/Blues,genre,0.16666666666666666
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,latin,Latina,genre,0.16666666666666666
+bdea7742-6e9c-4020-8a1b-55afdfd1c502,pop,Pop,genre,0.16666666666666666
+becbdb07-b258-4824-afe9-1e802f15223a,alternative hip hop,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,conscious hip hop,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,dance,Eletronica/Dance,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,disco,Eletronica/Dance,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,future bass,Outros/Nao classificado,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,gangsta rap,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,hardcore hip hop,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,house,Eletronica/Dance,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,jazz,Jazz/Blues,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,jazz rap,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,pop,Pop,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,r&b,R&B/Soul,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,trap,Hip-Hop/Rap,artist_genre_fallback,0.0625
+becbdb07-b258-4824-afe9-1e802f15223a,west coast hip hop,Hip-Hop/Rap,artist_genre_fallback,0.0625
+bfda60fd-98b4-4295-a461-6a257c203e07,contemporary r&b,R&B/Soul,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,dance,Eletronica/Dance,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,dance-pop,Pop,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,disco,Eletronica/Dance,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,easy listening,Vocal/Tradicional,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,pop,Pop,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,pop soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,r&b,R&B/Soul,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,soul,R&B/Soul,artist_genre_fallback,0.09090909090909091
+bfda60fd-98b4-4295-a461-6a257c203e07,synth-pop,Pop,artist_genre_fallback,0.09090909090909091
+c0035654-9b35-482d-ae42-5b3455c9b661,classic country,Country/Folk,genre,0.25
+c0035654-9b35-482d-ae42-5b3455c9b661,contemporary country,Country/Folk,genre,0.25
+c0035654-9b35-482d-ae42-5b3455c9b661,country,Country/Folk,genre,0.25
+c0035654-9b35-482d-ae42-5b3455c9b661,neo-traditional country,Country/Folk,genre,0.25
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,contemporary r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,dance-pop,Pop,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,disco,Eletronica/Dance,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,electronic,Eletronica/Dance,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,funk,R&B/Soul,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,r&b,R&B/Soul,artist_genre_fallback,0.14285714285714285
+c1222f8a-7e92-4e17-bbb3-381d98c4bd8a,synth funk,R&B/Soul,artist_genre_fallback,0.14285714285714285
+c34e5409-8b02-4518-b141-4cf619dc0bc2,blues,Jazz/Blues,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,classic country,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,country,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,country blues,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,country gospel,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,folk,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,gospel,Gospel/Religiosa,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,honky tonk,Outros/Nao classificado,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,outlaw country,Country/Folk,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,poetry,Outros/Nao classificado,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,rockabilly,Rock,artist_genre_fallback,0.08333333333333333
+c34e5409-8b02-4518-b141-4cf619dc0bc2,traditional country,Country/Folk,artist_genre_fallback,0.08333333333333333
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,arena rock,Rock,genre,0.16666666666666666
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,classic rock,Rock,genre,0.16666666666666666
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,pop,Pop,genre,0.16666666666666666
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,pop rock,Rock,genre,0.16666666666666666
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,rock,Rock,genre,0.16666666666666666
+c405da08-21e1-42ee-9d6b-effc4f2b6cef,soft rock,Rock,genre,0.16666666666666666
+c6cf4924-75b7-40b3-8d66-f50ff8aec30e,contemporary r&b,R&B/Soul,genre,0.25
+c6cf4924-75b7-40b3-8d66-f50ff8aec30e,hip hop,Hip-Hop/Rap,genre,0.25
+c6cf4924-75b7-40b3-8d66-f50ff8aec30e,pop,Pop,genre,0.25
+c6cf4924-75b7-40b3-8d66-f50ff8aec30e,pop rap,Hip-Hop/Rap,genre,0.25
+c829ed77-4332-42e0-a252-d3476d7c4374,classic rock,Rock,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,glam,Outros/Nao classificado,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,hard rock,Rock,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,pop,Pop,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,pop rock,Rock,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,rock,Rock,genre,0.14285714285714285
+c829ed77-4332-42e0-a252-d3476d7c4374,soft rock,Rock,genre,0.14285714285714285
+c85a7c9b-54eb-4318-96ec-b2435d09107c,funk,R&B/Soul,genre,0.25
+c85a7c9b-54eb-4318-96ec-b2435d09107c,motown,R&B/Soul,genre,0.25
+c85a7c9b-54eb-4318-96ec-b2435d09107c,r&b,R&B/Soul,genre,0.25
+c85a7c9b-54eb-4318-96ec-b2435d09107c,soul,R&B/Soul,genre,0.25
+cc6a608f-d0a0-46cd-b26b-adb1a25b2fa5,blues,Jazz/Blues,artist_genre_fallback,0.2
+cc6a608f-d0a0-46cd-b26b-adb1a25b2fa5,country,Country/Folk,artist_genre_fallback,0.2
+cc6a608f-d0a0-46cd-b26b-adb1a25b2fa5,country pop,Pop,artist_genre_fallback,0.2
+cc6a608f-d0a0-46cd-b26b-adb1a25b2fa5,outlaw country,Country/Folk,artist_genre_fallback,0.2
+cc6a608f-d0a0-46cd-b26b-adb1a25b2fa5,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.2
+cd0e12ba-77ed-43b8-85d5-125476dc0c8b,bubblegum pop,Pop,genre,0.3333333333333333
+cd0e12ba-77ed-43b8-85d5-125476dc0c8b,pop,Pop,genre,0.3333333333333333
+cd0e12ba-77ed-43b8-85d5-125476dc0c8b,rock,Rock,genre,0.3333333333333333
+cec04c1c-9800-4232-a548-092d55b9499a,country,Country/Folk,artist_genre_fallback,0.5
+cec04c1c-9800-4232-a548-092d55b9499a,nashville sound,Outros/Nao classificado,artist_genre_fallback,0.5
+cf3c7838-ca2e-4c56-8ef1-206ec3ca1161,hip hop,Hip-Hop/Rap,genre,0.3333333333333333
+cf3c7838-ca2e-4c56-8ef1-206ec3ca1161,r&b,R&B/Soul,genre,0.3333333333333333
+cf3c7838-ca2e-4c56-8ef1-206ec3ca1161,soul,R&B/Soul,genre,0.3333333333333333
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,alternative pop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,boogie,Outros/Nao classificado,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,contemporary r&b,R&B/Soul,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,dance-pop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,dream pop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,electropop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,europop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,funktronica,R&B/Soul,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,house,Eletronica/Dance,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,indie pop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,leftfield,Outros/Nao classificado,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,nu disco,Eletronica/Dance,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,pop,Pop,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,r&b,R&B/Soul,artist_genre_fallback,0.06666666666666667
+d1f8ccd0-6898-48dc-acd6-e42a4c60956e,synth-pop,Pop,artist_genre_fallback,0.06666666666666667
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,club,Outros/Nao classificado,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,contemporary r&b,R&B/Soul,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,crunk,Outros/Nao classificado,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,dance-pop,Pop,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,pop,Pop,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,r&b,R&B/Soul,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,soul,R&B/Soul,artist_genre_fallback,0.1
+d30e8a4d-6a2b-469e-a030-a72689e25ac8,trap,Hip-Hop/Rap,artist_genre_fallback,0.1
+d57c4cc0-902f-411f-a319-8170913f47a0,pop,Pop,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,pop rock,Rock,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,quiet storm,Outros/Nao classificado,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,r&b,R&B/Soul,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,rock,Rock,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,smooth soul,R&B/Soul,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,soft rock,Rock,genre,0.125
+d57c4cc0-902f-411f-a319-8170913f47a0,soul,R&B/Soul,genre,0.125
+d7500dd6-b815-4299-88c6-3fbda358f1fc,ballad,Outros/Nao classificado,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,dance-pop,Pop,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,folk,Country/Folk,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,indie pop,Pop,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,pop,Pop,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,pop rock,Rock,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,r&b,R&B/Soul,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,rock,Rock,genre,0.1111111111111111
+d7500dd6-b815-4299-88c6-3fbda358f1fc,singer-songwriter,Outros/Nao classificado,genre,0.1111111111111111
+d7923558-0e8d-4468-9c99-81ff6e4d8ab3,country,Country/Folk,artist_genre_fallback,0.5
+d7923558-0e8d-4468-9c99-81ff6e4d8ab3,western swing,Jazz/Blues,artist_genre_fallback,0.5
+d85fd2e8-6174-4ffe-bf30-7ddbb9528374,country,Country/Folk,artist_genre_fallback,0.25
+d85fd2e8-6174-4ffe-bf30-7ddbb9528374,country pop,Pop,artist_genre_fallback,0.25
+d85fd2e8-6174-4ffe-bf30-7ddbb9528374,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.25
+d85fd2e8-6174-4ffe-bf30-7ddbb9528374,stomp and holler,Outros/Nao classificado,artist_genre_fallback,0.25
+d91dfb76-2aa9-43cb-b487-769cb2bbf943,r&b,R&B/Soul,artist_genre_fallback,1.0
+d9af093b-3593-45f1-a23f-863e0bb15c6f,americana,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,blues,Jazz/Blues,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,classic country,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,country,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,country gospel,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,folk,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,gospel,Gospel/Religiosa,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,outlaw country,Country/Folk,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,rock and roll,Rock,artist_genre_fallback,0.1
+d9af093b-3593-45f1-a23f-863e0bb15c6f,rockabilly,Rock,artist_genre_fallback,0.1
+db0f3ce6-34a3-4faa-b087-e0a1589efc85,country,Country/Folk,artist_genre_fallback,0.5
+db0f3ce6-34a3-4faa-b087-e0a1589efc85,outlaw country,Country/Folk,artist_genre_fallback,0.5
+db8ba298-de10-4842-9ae3-7184b33b7eeb,blues,Jazz/Blues,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,contemporary r&b,R&B/Soul,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,hip hop,Hip-Hop/Rap,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,neo soul,R&B/Soul,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,pop,Pop,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,r&b,R&B/Soul,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,singer-songwriter,Outros/Nao classificado,genre,0.125
+db8ba298-de10-4842-9ae3-7184b33b7eeb,soul,R&B/Soul,genre,0.125
+dcbbf3d2-22dc-4e76-855f-28a16b5dbae4,classic country,Country/Folk,genre,0.25
+dcbbf3d2-22dc-4e76-855f-28a16b5dbae4,country,Country/Folk,genre,0.25
+dcbbf3d2-22dc-4e76-855f-28a16b5dbae4,country rock,Rock,genre,0.25
+dcbbf3d2-22dc-4e76-855f-28a16b5dbae4,honky tonk,Outros/Nao classificado,genre,0.25
+dd65eb6f-129f-48fa-acaf-1a3d1626b291,classic country,Country/Folk,genre,0.2
+dd65eb6f-129f-48fa-acaf-1a3d1626b291,contemporary country,Country/Folk,genre,0.2
+dd65eb6f-129f-48fa-acaf-1a3d1626b291,country,Country/Folk,genre,0.2
+dd65eb6f-129f-48fa-acaf-1a3d1626b291,pop,Pop,genre,0.2
+dd65eb6f-129f-48fa-acaf-1a3d1626b291,soft rock,Rock,genre,0.2
+de82a47a-7073-480c-a407-3cb3e88e401a,contemporary r&b,R&B/Soul,artist_genre_fallback,0.2
+de82a47a-7073-480c-a407-3cb3e88e401a,new jack swing,Jazz/Blues,artist_genre_fallback,0.2
+de82a47a-7073-480c-a407-3cb3e88e401a,pop soul,R&B/Soul,artist_genre_fallback,0.2
+de82a47a-7073-480c-a407-3cb3e88e401a,quiet storm,Outros/Nao classificado,artist_genre_fallback,0.2
+de82a47a-7073-480c-a407-3cb3e88e401a,smooth soul,R&B/Soul,artist_genre_fallback,0.2
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,americana,Country/Folk,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,art pop,Pop,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,contemporary r&b,R&B/Soul,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,dance,Eletronica/Dance,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,dance-pop,Pop,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,edm,Eletronica/Dance,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,electro house,Eletronica/Dance,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,electronic,Eletronica/Dance,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,electropop,Pop,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,funk,R&B/Soul,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,jazz,Jazz/Blues,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,new jack swing,Jazz/Blues,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,new wave,Outros/Nao classificado,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,pop,Pop,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,pop rock,Rock,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,r&b,R&B/Soul,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,reggae,Reggae/Caribenha,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,rock,Rock,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,soul,R&B/Soul,artist_genre_fallback,0.047619047619047616
+e055d5d0-a8e2-4b2b-9f44-b0d7d3a9a753,synth-pop,Pop,artist_genre_fallback,0.047619047619047616
+e0b6788c-5391-4644-ad2e-a559a8ae99e9,country,Country/Folk,artist_genre_fallback,1.0
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,contemporary r&b,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,hip hop soul,Hip-Hop/Rap,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,jazz,Jazz/Blues,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,jazz pop,Pop,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,neo soul,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,pop,Pop,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,pop soul,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,r&b,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,smooth soul,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,soul,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e46dbd9a-ab47-4e2b-83ee-263a0d6d6392,southern soul,R&B/Soul,artist_genre_fallback,0.08333333333333333
+e57599b2-db4d-42a3-a598-e92f2846dd17,baroque pop,Pop,artist_genre_fallback,0.2
+e57599b2-db4d-42a3-a598-e92f2846dd17,country,Country/Folk,artist_genre_fallback,0.2
+e57599b2-db4d-42a3-a598-e92f2846dd17,country pop,Pop,artist_genre_fallback,0.2
+e57599b2-db4d-42a3-a598-e92f2846dd17,folk pop,Pop,artist_genre_fallback,0.2
+e57599b2-db4d-42a3-a598-e92f2846dd17,nashville sound,Outros/Nao classificado,artist_genre_fallback,0.2
+e6cd0449-8ddc-4ba2-8cb1-9b200d274598,alternative country,Country/Folk,genre,0.25
+e6cd0449-8ddc-4ba2-8cb1-9b200d274598,contemporary country,Country/Folk,genre,0.25
+e6cd0449-8ddc-4ba2-8cb1-9b200d274598,country,Country/Folk,genre,0.25
+e6cd0449-8ddc-4ba2-8cb1-9b200d274598,country rock,Rock,genre,0.25
+e751a639-1bc4-499f-92e4-8961091e2f2d,contemporary r&b,R&B/Soul,artist_genre_fallback,0.3333333333333333
+e751a639-1bc4-499f-92e4-8961091e2f2d,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.3333333333333333
+e751a639-1bc4-499f-92e4-8961091e2f2d,r&b,R&B/Soul,artist_genre_fallback,0.3333333333333333
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,contemporary r&b,R&B/Soul,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,disco,Eletronica/Dance,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,funk,R&B/Soul,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,motown,R&B/Soul,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,pop,Pop,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,r&b,R&B/Soul,genre,0.14285714285714285
+e8fbe22d-e800-426f-bb1e-d60bcc4d8ad1,soul,R&B/Soul,genre,0.14285714285714285
+eb6fd4fc-9b4a-475d-8afc-ed0a4983a911,contemporary r&b,R&B/Soul,artist_genre_fallback,1.0
+edfc4ce6-0bfb-4265-a780-3f732ee60f3a,blues,Jazz/Blues,artist_genre_fallback,0.2
+edfc4ce6-0bfb-4265-a780-3f732ee60f3a,jazz,Jazz/Blues,artist_genre_fallback,0.2
+edfc4ce6-0bfb-4265-a780-3f732ee60f3a,r&b,R&B/Soul,artist_genre_fallback,0.2
+edfc4ce6-0bfb-4265-a780-3f732ee60f3a,soul,R&B/Soul,artist_genre_fallback,0.2
+edfc4ce6-0bfb-4265-a780-3f732ee60f3a,vocal jazz,Jazz/Blues,artist_genre_fallback,0.2
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,contemporary r&b,R&B/Soul,genre,0.16666666666666666
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,euro house,Eletronica/Dance,genre,0.16666666666666666
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,hip hop,Hip-Hop/Rap,genre,0.16666666666666666
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,new jack swing,Jazz/Blues,genre,0.16666666666666666
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,r&b,R&B/Soul,genre,0.16666666666666666
+ee7f85a5-45e8-4f52-aa9b-983db5e52cd1,soul,R&B/Soul,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,contemporary r&b,R&B/Soul,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,neo soul,R&B/Soul,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,pop,Pop,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,pop soul,R&B/Soul,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,r&b,R&B/Soul,genre,0.16666666666666666
+f367ad6e-efd5-4496-aba5-21a4edcd82c6,soul,R&B/Soul,genre,0.16666666666666666
+f3f9d69b-43f5-477f-b72e-8efb3faa9a91,country,Country/Folk,artist_genre_fallback,0.5
+f3f9d69b-43f5-477f-b72e-8efb3faa9a91,singer-songwriter,Outros/Nao classificado,artist_genre_fallback,0.5
+f434be28-099c-4492-9d32-e5e4a55eb32e,jazz,Jazz/Blues,genre,0.5
+f434be28-099c-4492-9d32-e5e4a55eb32e,pop,Pop,genre,0.5
+f67f8d1f-51f5-42fa-830b-7153d752cab4,contemporary r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+f67f8d1f-51f5-42fa-830b-7153d752cab4,crunk,Outros/Nao classificado,artist_genre_fallback,0.16666666666666666
+f67f8d1f-51f5-42fa-830b-7153d752cab4,new jack swing,Jazz/Blues,artist_genre_fallback,0.16666666666666666
+f67f8d1f-51f5-42fa-830b-7153d752cab4,pop,Pop,artist_genre_fallback,0.16666666666666666
+f67f8d1f-51f5-42fa-830b-7153d752cab4,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.16666666666666666
+f67f8d1f-51f5-42fa-830b-7153d752cab4,r&b,R&B/Soul,artist_genre_fallback,0.16666666666666666
+f7e78377-bd7b-4774-94ff-86053e260a0f,alternative rock,Rock,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,club,Outros/Nao classificado,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,contemporary r&b,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,dance,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,dance-pop,Pop,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,electropop,Pop,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,funk,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,hip hop,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,jazz pop,Pop,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,new jack swing,Jazz/Blues,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,new wave,Outros/Nao classificado,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,nu disco,Eletronica/Dance,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,pop,Pop,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,pop rap,Hip-Hop/Rap,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,pop soul,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,r&b,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,reggae,Reggae/Caribenha,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,rock,Rock,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,soul,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,synth funk,R&B/Soul,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,synth-pop,Pop,artist_genre_fallback,0.045454545454545456
+f7e78377-bd7b-4774-94ff-86053e260a0f,turntablism,Outros/Nao classificado,artist_genre_fallback,0.045454545454545456
+f7eb64ad-8148-4c96-9d53-5096176fa8ab,contemporary r&b,R&B/Soul,genre,0.2
+f7eb64ad-8148-4c96-9d53-5096176fa8ab,hip hop,Hip-Hop/Rap,genre,0.2
+f7eb64ad-8148-4c96-9d53-5096176fa8ab,neo soul,R&B/Soul,genre,0.2
+f7eb64ad-8148-4c96-9d53-5096176fa8ab,r&b,R&B/Soul,genre,0.2
+f7eb64ad-8148-4c96-9d53-5096176fa8ab,soul,R&B/Soul,genre,0.2
+f7eeae57-033a-4183-98bf-808769d865db,classic rock,Rock,genre,0.2
+f7eeae57-033a-4183-98bf-808769d865db,new wave,Outros/Nao classificado,genre,0.2
+f7eeae57-033a-4183-98bf-808769d865db,pop,Pop,genre,0.2
+f7eeae57-033a-4183-98bf-808769d865db,power pop,Pop,genre,0.2
+f7eeae57-033a-4183-98bf-808769d865db,rock,Rock,genre,0.2
+f852074f-0162-45cd-9ca1-900fd61f20f4,classic country,Country/Folk,genre,0.3333333333333333
+f852074f-0162-45cd-9ca1-900fd61f20f4,country,Country/Folk,genre,0.3333333333333333
+f852074f-0162-45cd-9ca1-900fd61f20f4,pop,Pop,genre,0.3333333333333333
+fac61a09-4c85-4583-8786-ad7c41b00c48,pop,Pop,genre,1.0
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,bubblegum dance,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,club,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,dance-pop,Pop,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,electronic,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,euro house,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,eurodance,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,europop,Pop,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,hi-nrg,Outros/Nao classificado,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,pop,Pop,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,reggae,Reggae/Caribenha,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,reggae-pop,Pop,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,ska,Reggae/Caribenha,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,synth-pop,Pop,artist_genre_fallback,0.07142857142857142
+fafeff1c-bbe7-4a07-82b0-1f406d2b2b91,techno,Eletronica/Dance,artist_genre_fallback,0.07142857142857142
+fbcd0a63-2565-4610-a1e8-612d59851df7,ballad,Outros/Nao classificado,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,contemporary r&b,R&B/Soul,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,dance-pop,Pop,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,disco,Eletronica/Dance,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,funk,R&B/Soul,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,pop,Pop,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,r&b,R&B/Soul,genre,0.125
+fbcd0a63-2565-4610-a1e8-612d59851df7,soul,R&B/Soul,genre,0.125
+fbd17fd7-89ed-4500-b5e6-14fd66cf6a80,contemporary country,Country/Folk,genre,0.25
+fbd17fd7-89ed-4500-b5e6-14fd66cf6a80,country,Country/Folk,genre,0.25
+fbd17fd7-89ed-4500-b5e6-14fd66cf6a80,country pop,Pop,genre,0.25
+fbd17fd7-89ed-4500-b5e6-14fd66cf6a80,country rock,Rock,genre,0.25
+fedfdaa8-e7ce-4b33-8126-7dbbc8fe553e,hip hop,Hip-Hop/Rap,genre,0.25
+fedfdaa8-e7ce-4b33-8126-7dbbc8fe553e,pop,Pop,genre,0.25
+fedfdaa8-e7ce-4b33-8126-7dbbc8fe553e,r&b,R&B/Soul,genre,0.25
+fedfdaa8-e7ce-4b33-8126-7dbbc8fe553e,soul,R&B/Soul,genre,0.25
+ff431abe-e7f2-4d74-9621-2e8bf0885504,pop,Pop,genre,0.25
+ff431abe-e7f2-4d74-9621-2e8bf0885504,rock,Rock,genre,0.25
+ff431abe-e7f2-4d74-9621-2e8bf0885504,rock and roll,Rock,genre,0.25
+ff431abe-e7f2-4d74-9621-2e8bf0885504,surf,Outros/Nao classificado,genre,0.25

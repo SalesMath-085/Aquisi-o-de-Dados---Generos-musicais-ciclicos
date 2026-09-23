@@ -1,0 +1,36 @@
+tabela,campo,tipo,descricao,origem
+chart_tracks,chart_year,inteiro,Ano do ranking anual,Wikipedia HTML
+chart_tracks,chart_category,categoria,Categoria Billboard: Pop; R&B/Soul/Hip-Hop; ou Country,Wikipedia HTML
+chart_tracks,chart_entry,inteiro,Ordem quando a fonte publica mais de uma entrada na mesma categoria e ano,Wikipedia HTML
+chart_tracks,title_component,inteiro,Ordem da faixa dentro de um compacto de lado duplo,Calculado
+chart_tracks,rank,inteiro,Posicao da faixa no ranking anual,Wikipedia HTML
+chart_tracks,title_raw,texto,Titulo da faixa; separado do outro lado quando a fonte publica compacto duplo,Wikipedia HTML e limpeza estrutural
+chart_tracks,source_title_raw,texto,Titulo completo da entrada antes de separar lados do compacto,Wikipedia HTML
+chart_tracks,artist_raw,texto,Credito de artista exatamente extraido da tabela,Wikipedia HTML
+chart_tracks,source_url,texto,URL da pagina anual,Wikipedia
+chart_tracks,recording_mbid,texto,Identificador estavel da gravacao,MusicBrainz API
+chart_tracks,match_status,categoria,Decisao automatica de correspondencia,Calculado
+chart_tracks,match_score,decimal,Escore composto de 0 a 1,Calculado
+chart_tracks,canonical_title,texto,Titulo canonico da gravacao,MusicBrainz API
+chart_tracks,canonical_artist,texto,Credito canonico de artista,MusicBrainz API
+chart_tracks,first_release_date,data parcial,Primeira data de lancamento conhecida,MusicBrainz API
+chart_tracks,first_release_year,inteiro,Ano extraido da primeira data,Calculado
+chart_tracks,track_age_at_chart,inteiro,Idade da gravacao no ano do ranking,Calculado
+chart_tracks,duration_ms,inteiro,Duracao da gravacao em milissegundos,MusicBrainz API
+chart_tracks,isrcs_json,JSON,Lista de codigos ISRC,MusicBrainz API
+chart_tracks,release_count,inteiro,Numero de lancamentos retornados na consulta,MusicBrainz API
+chart_tracks,chart_weight,decimal,Peso unitario do evento anual,Calculado
+chart_tracks,matched,booleano,Verdadeiro para match aceito automaticamente,Calculado
+chart_tracks,raw_html_path,texto,Caminho do HTML bruto,Proveniencia
+chart_tracks,raw_search_path,texto,Caminho do JSON bruto de busca,Proveniencia
+chart_tracks,raw_lookup_path,texto,Caminho do JSON bruto detalhado,Proveniencia
+track_genres,recording_mbid,texto,Chave da gravacao,MusicBrainz API
+track_genres,genre,texto,Genero ou tag positiva preservada,MusicBrainz API
+track_genres,macro_genre,categoria,Agrupamento analitico versionado,Calculado
+track_genres,genre_source,categoria,Indica genero direto ou fallback por tag,Calculado
+track_genres,genre_weight,decimal,Peso fracionario 1 dividido pelo numero de generos,Calculado
+genre_year,chart_year,inteiro,Ano do ranking,Calculado
+genre_year,macro_genre,categoria,Macrogenero,Calculado
+genre_year,fractional_tracks,decimal,Soma dos pesos fracionarios no ano,Calculado
+genre_year,chart_weighted_presence,decimal,Soma do peso fracionario dos eventos anuais,Calculado
+genre_year,share_fractional,decimal,Participacao do macrogenero entre faixas com genero,Calculado
