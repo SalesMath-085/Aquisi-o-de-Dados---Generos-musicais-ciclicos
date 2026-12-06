@@ -105,3 +105,25 @@ O log `metadados/proveniencia.csv` registra fonte, entidade, URL exata, parâmet
 - 13 correspondências aguardam revisão manual e 2 permanecem sem candidato adequado. Esses casos continuam na base, mas não recebem MBID automaticamente.
 - Nenhuma idade negativa de gravação e nenhuma duplicata da chave do evento.
 - Todos os nove controles da auditoria passaram e os cinco testes automatizados foram aprovados.
+
+## Rankings anuais da Hot 100 (2000–2025)
+
+A tabela `dados_intermediarios/hot100_anual.csv` contém o Top 100 de fim de ano dos EUA, com ano, posição, título, artista e a página anual da Wikipédia. Uma faixa pode figurar em mais de um ano. A chave desta tabela é `chart_year, rank`.
+
+A etapa adicional usa os CSVs incluídos no repositório e funciona offline:
+
+```bash
+.venv/bin/python run_pipeline.py hot100
+```
+
+- `dados_tratados/chart_tracks_combinado.csv` reúne todas as posições anuais e as linhas da tabela histórica. As 25 colunas da base original são preservadas. Filtre `chart_scope` por `hot100_anual` ou `lider_categoria` antes de calcular participações. A mesma música pode ter eventos nas duas amostras.
+- `dados_tratados/hot100_top20.csv` contém 520 posições para análise de estilos. `genres_json` registra os rótulos do MusicBrainz. Em `genre_source`, `genre` indica gênero da gravação e valores com `artist_` indicam classificação do artista herdada da base histórica. `genres_wikipedia_json` registra separadamente os gêneros publicados na ficha da canção. Listas vazias representam informação ausente.
+- `dados_intermediarios/hot100_musicbrainz.csv` e `hot100_generos_wikipedia.csv` guardam os vínculos por ano e posição, com título, artista e URL de evidência. Os MBIDs de séries anuais foram comparados com título e crédito do ranking. Correspondências ambíguas e datas conhecidas posteriores ao ranking ficaram de fora.
+- `matched` informa se a correspondência ao MusicBrainz foi aceita. Para a amostra histórica, alguns candidatos em revisão também têm MBID: use o indicador antes de analisar gravações. `outside_top20` indica posição fora do recorte para novas consultas. Uma faixa fora do Top 20 ainda pode herdar um vínculo histórico exato.
+- As fontes de gênero descrevem estilos atribuídos à faixa. Um rótulo não documenta por si só uma influência, sample ou referência visual. A coleta anual também não mede semanas na parada.
+
+Para repetir a raspagem, configure `MUSIC_DATA_CONTACT` conforme a seção de instalação e execute `.venv/bin/python run_pipeline.py hot100 --atualizar-ranking`. O coletor baixa cada página anual, remove notas, expande células de artista compartilhadas e exige as posições de 1 a 100 antes de substituir a tabela. Os HTMLs de uma nova coleta são preservados em `dados_brutos/wikipedia/hot100/` com proveniência. O snapshot distribuído contém os dados tabulares e as URLs de origem.
+
+Para consultar candidatos e gravar detalhes adicionais pelo Web Service 2, execute `.venv/bin/python run_pipeline.py hot100 --consultar-musicbrainz`. Esta opção reutiliza o cache e os critérios de correspondência originais. Resultados intermediários novos ficam em `dados_intermediarios/hot100_consultas/`. Os CSVs históricos continuam disponíveis.
+
+A cobertura por ano está em `relatorios/cobertura_hot100.csv`. A coluna `with_genre` conta uma posição apenas uma vez quando há classificação em pelo menos uma fonte. Antes de comparar períodos, consulte essa cobertura. A coluna `genre_mb` inclui os fallbacks históricos identificados em `genre_source`; para análise estrita use apenas registros com `genre_source == "genre"`.
