@@ -173,7 +173,7 @@ def _search_filename(row: pd.Series) -> Path:
     return RAW_DIR / "musicbrainz" / "search" / f"{digest}.json"
 
 
-def search_recordings(chart: pd.DataFrame) -> pd.DataFrame:
+def search_recordings(chart: pd.DataFrame, output_dir: Path = INTERIM_DIR) -> pd.DataFrame:
     client = _client()
     unique = _unique_search_rows(chart)
     rows: list[dict[str, Any]] = []
@@ -276,14 +276,14 @@ def search_recordings(chart: pd.DataFrame) -> pd.DataFrame:
             }
         )
         if (index + 1) % 100 == 0:
-            pd.DataFrame(rows).to_csv(INTERIM_DIR / "musicbrainz_matches.partial.csv", index=False)
+            pd.DataFrame(rows).to_csv(output_dir / "musicbrainz_matches.partial.csv", index=False)
 
     result = pd.DataFrame(rows)
-    result.to_csv(INTERIM_DIR / "musicbrainz_matches.csv", index=False)
+    result.to_csv(output_dir / "musicbrainz_matches.csv", index=False)
     result[result["match_status"] != "auto_accepted"].to_csv(
-        INTERIM_DIR / "musicbrainz_revisao_manual.csv", index=False
+        output_dir / "musicbrainz_revisao_manual.csv", index=False
     )
-    partial = INTERIM_DIR / "musicbrainz_matches.partial.csv"
+    partial = output_dir / "musicbrainz_matches.partial.csv"
     if partial.exists():
         partial.unlink()
     return result
@@ -293,7 +293,7 @@ def _lookup_path(mbid: str) -> Path:
     return RAW_DIR / "musicbrainz" / "recording" / f"{mbid}.json"
 
 
-def lookup_recordings(matches: pd.DataFrame) -> pd.DataFrame:
+def lookup_recordings(matches: pd.DataFrame, output_dir: Path = INTERIM_DIR) -> pd.DataFrame:
     client = _client()
     mbids = sorted(set(matches.loc[matches["match_status"] == "auto_accepted", "recording_mbid"].dropna()))
     rows: list[dict[str, Any]] = []
@@ -345,10 +345,10 @@ def lookup_recordings(matches: pd.DataFrame) -> pd.DataFrame:
             }
         )
         if (index + 1) % 100 == 0:
-            pd.DataFrame(rows).to_csv(INTERIM_DIR / "musicbrainz_recordings.partial.csv", index=False)
+            pd.DataFrame(rows).to_csv(output_dir / "musicbrainz_recordings.partial.csv", index=False)
     result = pd.DataFrame(rows)
-    result.to_csv(INTERIM_DIR / "musicbrainz_recordings.csv", index=False)
-    partial = INTERIM_DIR / "musicbrainz_recordings.partial.csv"
+    result.to_csv(output_dir / "musicbrainz_recordings.csv", index=False)
+    partial = output_dir / "musicbrainz_recordings.partial.csv"
     if partial.exists():
         partial.unlink()
     return result
